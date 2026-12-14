@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.0"
+  version: "2.0.0"
 
 package:
   name: pelicanfs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pelicanfs/pelicanfs-${{ version }}.tar.gz
-  sha256: d4dfe09c6100fe45ae662b55f290d58f386c6d8c4f6b93c2d0e2ea3da2b4f9d3
+  sha256: 5431ea0aabe335eabac8864afc6e702e36eb61079dbc6b178f488db8f1e2034f
 
 build:
   number: 0
